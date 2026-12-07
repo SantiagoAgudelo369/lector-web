@@ -23,4 +23,8 @@ python lector_web.py red https://example.com
 
 Las capturas quedan en la carpeta `capturas/` junto al script, o donde digas con `--out`.
 
+## Licencia
+
+MIT (archivo LICENSE).
+
 *English: a headless Chromium page reader for JavaScript-heavy pages: rendered text, final HTML, screenshots, JS evaluation and a network log.*
